@@ -16,7 +16,7 @@
 
 ## W1 · ② 二分查找 / 二分答案（12/01–12/06，3 题）
 - [ 🚅 ] [P2249](https://www.luogu.com.cn/problem/P2249) 查找 [学]
-- [ ] [P1873](https://www.luogu.com.cn/problem/P1873) 砍树 [验]
+- [ 🚂 ] [P1873](https://www.luogu.com.cn/problem/P1873) 砍树 [验]
 - [ ] [P1182](https://www.luogu.com.cn/problem/P1182) 数列分段 Section II [迁]
 
 ## W1 · cacc 找感觉（12/03–12/05，3 题，可选）

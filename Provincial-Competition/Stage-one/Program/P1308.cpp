@@ -7,7 +7,7 @@ using namespace std;
 void fromBigtoSmall(string &str)
 {
     for (int i = 0; i < str.length(); i++)
-        if (str[i] >= 65 && str[i] <= 90)
+        if (isupper(str[i]))
             str[i] += 32;
 }
 
@@ -15,7 +15,8 @@ int main()
 {
     string word, essay;
     freopen("../Datain/P1308.datain", "r", stdin);
-    cin >> word >> essay;
+    cin>>word;
+    getline(cin,essay);
     cout<<"word="<<word<<"\n";
     cout<<"essay="<<essay<<"\n";
     fromBigtoSmall(word);

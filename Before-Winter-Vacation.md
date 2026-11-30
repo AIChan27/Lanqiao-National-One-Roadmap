@@ -21,7 +21,7 @@
 
 ## W1 · cacc 找感觉（12/03–12/05，3 题，可选）
 > 12/06 比赛，裸考找感觉。三题各 30 分钟，不深究、不追分。
-- [ ] [P1042](https://www.luogu.com.cn/problem/P1042) 乒乓球 [模拟]
+- [ 🚄 ] [P1042](https://www.luogu.com.cn/problem/P1042) 乒乓球 [模拟]
 - [ ] [P1308](https://www.luogu.com.cn/problem/P1308) 统计单词数 [字符串]
 - [ ] [P1605](https://www.luogu.com.cn/problem/P1605) 迷宫 [DFS]
 

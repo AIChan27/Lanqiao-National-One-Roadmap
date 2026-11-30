@@ -4,78 +4,60 @@
 
 using namespace std;
 
-const int MAXN = 5;
-int a[MAXN];
-
 int main()
 {
     int me = 0, it = 0;
-    string str;
+    string str, pingpang = "";
     bool flag = true;
     freopen("../Datain/P1042.datain", "r", stdin);
     while ((cin >> str) && flag)
     {
+
+        int getE = str.find('E');
+        if (getE != -1)
+        {
+            str = str.erase(getE);
+            flag = false;
+        }
+        pingpang += str;
+
         for (int i = 0; i < str.length(); i++)
         {
             if (str[i] == 'W')
-            {
                 me++;
-                a[0]++;
-            }
-            else if (str[i] == 'L')
-            {
-                it++;
-                a[1]++;
-            }
             else
+                it++;
+            if ((me >= 11) || (it >= 11))
             {
-                flag = false;
-                break;
-            }
-            if ((me == 11) || (it == 11))
-            {
-                cout << me << ":" << it << endl;
-                if (me == 11)
-                    me = 0;
-                else
-                    it = 0;
+                if (abs(me - it) >= 2)
+                {
+                    cout << me << ":" << it << "\n";
+                    me = it = 0;
+                }
             }
         }
     }
     cout << me << ":" << it << "\n";
-    cout<<"\n";
-    int me_21 = a[0] / 21;
-    int it_21 = a[1] / 21;
-    int length_21 = max(me_21, it_21);
-    for (int i = 0; i < length_21; i++)
-    {
-        if (a[0] >= 21)
-        {
-            me_21 = 21;
-            a[0] -= 21;
-        }
-        else if (a[0] > 0)
-        {
-            me_21 = a[0];
-            a[0] = 0;
-        }
-        else
-            a[0] = me_21 = 0;
+    cout << "\n";
 
-        if (a[1] >= 21)
-        {
-            it = 21;
-            a[1] -= 21;
-        }
-        else if (a[1] > 0)
-        {
-            it_21 = a[1];
-            a[1] = 0;
-        }
+    // 21分制
+    me = it = 0;
+    for (int i = 0; i < pingpang.length(); i++)
+    {
+        if (pingpang[i] == 'W')
+            me++;
         else
-            a[1] = me_21 = 0;
-        cout << me_21 << ":" << it_21 << "\n";
+            it++;
+        if ((me >= 21) || (it >= 21))
+        {
+            if (abs(me - it) >= 2)
+            {
+                cout << me << ":" << it << "\n";
+                me = it = 0;
+            }
+        }
     }
-    cout << a[0] << ":" << a[1] << "\n";
+    cout << me << ":" << it;
+
     return 0;
 }

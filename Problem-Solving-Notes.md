@@ -12,11 +12,11 @@
 
 ## 算法基础-排序：`std::sort`
 
-📖 **[点击这里查看C++ `std::sort` 用法整理 (sort.md)](./Algorithm-Notes/算法基础/排序/sort.md)**
+📖 **[点击这里查看C++ `std::sort` 用法整理 (sort.md)](./Algorithm-Notes/sort.md)**
 
 ## 算法基础-二分：二分查找
 
-📖 **[点击这里查看C++ 二分查找库函数用法整理 (binary_search.md)](./Algorithm-Notes/算法基础/二分/binary_search.md)**
+📖 **[点击这里查看C++ 二分查找库函数用法整理 (binary_search.md)](./Algorithm-Notes/binary_search.md)**
 
 ## C++中，无穷大与无穷小模板：
 
@@ -48,4 +48,8 @@ const long long INF_LL = 0x3f3f3f3f3f3f3f3fLL; // 约 4e18
 
 ## 算法基础-结构体：`struct`
 
-📖 **[点击这里查看C++ 结构体 (struct) 竞赛使用指南 (struct.md)](./Algorithm-Notes/算法基础/struct.md)**
+📖 **[点击这里查看C++ 结构体 (struct) 竞赛使用指南 (struct.md)](./Algorithm-Notes/struct.md)**
+
+## 算法基础-字符串：`string`
+
+📖 **[点击这里查看C++ string头文件竞赛使用指南 (string.md)](./Algorithm-Notes/string.md)**

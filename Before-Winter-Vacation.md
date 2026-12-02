@@ -44,20 +44,18 @@
 - [ ] [P1596](https://www.luogu.com.cn/problem/P1596) Lake Counting S [迁]
 
 ## W3 · 补 DFS
-| 题目状态 | 题目 | 类型 | 关键点 |
-| :--- | :--- | :--- | :--- |
-|  | [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) | 网格路径计数 | 回溯、终点判断 |
-|  | [P1596 Lake Counting](https://www.luogu.com.cn/problem/P1596) | 连通块（八方向） | 不撤销 |
-|  | [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 连通块 | 四方向 |
-|  | [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) | 连通块 / 染色 | 从边界外灌水 |
-|  | [P1706 全排列问题](https://www.luogu.com.cn/problem/P1706) | 全排列 | 字典序、`used` |
-|  | [P1157 组合的输出](https://www.luogu.com.cn/problem/P1157) | 组合 | `start` 参数 |
-|  | [P1036 选数](https://www.luogu.com.cn/problem/P1036) | 子集 / 组合 | 素数判断 |
-|  | [P1219 八皇后](https://www.luogu.com.cn/problem/P1219) | 逐行回溯 | 三条线标记 |
-|  | [P1784 数独](https://www.luogu.com.cn/problem/P1784) | 约束回溯 | 行/列/宫标记 |
-|  | [P1434 滑雪](https://www.luogu.com.cn/problem/P1434) | 记忆化搜索 | `memo` |
-|  | [P1120 小木棍](https://www.luogu.com.cn/problem/P1120) | 剪枝 | 四类剪枝 |
-|  | [P1763 埃及分数](https://www.luogu.com.cn/problem/P1763) | 迭代加深 / IDA* | 了解即可 |
+- [ ] [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) [网格路径计数--回溯、终点判断]
+- [ ] [P1596 Lake Counting](https://www.luogu.com.cn/problem/P1596) [连通块（八方向）--不撤销]
+- [ ] [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) [连通块--四方向]
+- [ ] [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) [连通块/染色--从边界外灌水]
+- [ ] [P1706 全排列问题](https://www.luogu.com.cn/problem/P1706) [全排列--字典序、`used`]
+- [ ] [P1157 组合的输出](https://www.luogu.com.cn/problem/P1157) [组合--`start`参数]
+- [ ] [P1036 选数](https://www.luogu.com.cn/problem/P1036) [子集/组合--素数判断] 
+- [ ] [P1219 八皇后](https://www.luogu.com.cn/problem/P1219) [逐行回溯--三条线标记]
+- [ ] [P1784 数独](https://www.luogu.com.cn/problem/P1784) [约束回溯--行/列/宫标记] 
+- [ ] [P1434 滑雪](https://www.luogu.com.cn/problem/P1434) [记忆化搜索--`memo`]
+- [ ] [P1120 小木棍](https://www.luogu.com.cn/problem/P1120) [剪枝--四类剪枝]
+- [ ] [P1763 埃及分数](https://www.luogu.com.cn/problem/P1763) [迭代加深--IDA*（了解即可）]
 
 ## W3 · ⑦ 贪心（12/17–12/18，2 题）
 - [ ] [P1803](https://www.luogu.com.cn/problem/P1803) 凌乱的yyy / 线段覆盖 [学]

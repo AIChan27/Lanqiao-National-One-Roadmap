@@ -10,10 +10,36 @@ const int dy[4] = {0, 0, -1, 1};
 int a[MAXN][MAXN];
 bool vit[MAXN][MAXN];
 
+int N, M, FX, FY, ans = 0;
+
+void DFS(int x, int y)
+{
+    // 判终点,方案数+1，并且不再往下走
+    if (x == FX && y == FY)
+    {
+        ans++;
+        return;
+    }
+    for (int i = 0; i < 4; i++)
+    {
+        int nx = x + dx[i];
+        int ny = y + dy[i];
+        // 判边界
+        if (nx < 1 || ny < 1 || nx > N || ny > M)
+            continue;
+        // 判访问+障碍
+        if (vit[nx][ny] || a[nx][ny] == 1)
+            continue;
+        vit[nx][ny] = true;
+        DFS(nx, ny);
+        vit[nx][ny] = false;
+    }
+}
+
 int main()
 {
-    int N, M, T, obstacle_x, obstacle_y, SX, SY, FX, FY, count = 0;
-    stack<pair<int, int>> st;
+
+    int T, obstacle_x, obstacle_y, SX, SY;
 
     freopen("../Datain/P1605.datain", "r", stdin);
     cin >> N >> M >> T >> SX >> SY >> FX >> FY;
@@ -23,34 +49,10 @@ int main()
         a[obstacle_x][obstacle_y] = 1;
     }
 
-    // for (int i = 0; i < N; i++)
-    //     for (int j = 0; j < M; j++)
-    //         cout << vit[i][j] << "\n";
-
-    st.push({SX, SY});
     vit[SX][SY] = true;
+    DFS(SX, SY);
 
-    while (!st.empty())
-    {
-        auto p = st.top();
-        st.pop();
-        for (int i = 0; i < 4; i++)
-        {
-            int nx = p.first + dx[i];
-            int ny = p.second + dy[i];
-            // 判终点
-            if (nx == FX && ny == FY)
-                count++;
-            // 判边界
-            if (nx == 0 || ny == 0 || nx > N || ny > M)
-                continue;
-            // 判访问+障碍
-            if (vit[nx][ny] || a[nx][ny] == 1)
-                continue;
-            vit[nx][ny] = true;
-            st.push({nx, ny});
-        }
-    }
-    cout << count << "\n";
+    cout << ans << "\n";
+
     return 0;
 }

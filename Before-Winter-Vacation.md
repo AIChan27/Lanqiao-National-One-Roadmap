@@ -44,9 +44,9 @@
 - [ ] [P1596](https://www.luogu.com.cn/problem/P1596) Lake Counting S [迁]
 
 ## W3 · 补 DFS
-| 题目状态 | 题目 | 类型 | 关键点 |
+| 状态 | 题目 | 类型 | 关键点 |
 | :--- | :--- | :--- | :--- |
-|  | [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) | 网格路径计数 | 回溯、终点判断 |
+|[ ]| [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) | 网格路径计数 | 回溯、终点判断 |
 |  | [P1596 Lake Counting](https://www.luogu.com.cn/problem/P1596) | 连通块（八方向） | 不撤销 |
 |  | [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 连通块 | 四方向 |
 |  | [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) | 连通块 / 染色 | 从边界外灌水 |

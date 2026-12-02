@@ -53,3 +53,7 @@ const long long INF_LL = 0x3f3f3f3f3f3f3f3fLL; // 约 4e18
 ## 算法基础-字符串：`string`
 
 📖 **[点击这里查看C++ string头文件竞赛使用指南 (string.md)](./Algorithm-Notes/string.md)**
+
+## 算法基础-DFS：`Depth First Search`
+
+📖 **[点击这里查看C++ Depth First Search竞赛使用指南 (dfs.md)](./Algorithm-Notes/dfs.md)**

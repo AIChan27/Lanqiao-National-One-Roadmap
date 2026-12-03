@@ -47,8 +47,8 @@
 | 状态 | 题目 | 类型 | 关键点 |
 | :--- | :--- | :--- | :--- |
 |🚂| [P1605 迷宫](https://www.luogu.com.cn/problem/P1605) | 网格路径计数 | 回溯、终点判断 |
-|  | [P1596 Lake Counting](https://www.luogu.com.cn/problem/P1596) | 连通块（八方向） | 不撤销 |
-|  | [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 连通块 | 四方向 |
+|🚅| [P1596 Lake Counting](https://www.luogu.com.cn/problem/P1596) | 连通块（八方向） | 不撤销 |
+|🚅| [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 连通块 | 四方向 |
 |  | [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) | 连通块 / 染色 | 从边界外灌水 |
 |  | [P1706 全排列问题](https://www.luogu.com.cn/problem/P1706) | 全排列 | 字典序、`used` |
 |  | [P1157 组合的输出](https://www.luogu.com.cn/problem/P1157) | 组合 | `start` 参数 |

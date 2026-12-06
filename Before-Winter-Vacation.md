@@ -26,7 +26,7 @@
 - [ 🚂 ] [P1605](https://www.luogu.com.cn/problem/P1605) 迷宫 [DFS]
 
 ## W2 · ③ 双指针 / 滑动窗口（12/07–12/09，2 题）
-- [ ] [P1638](https://www.luogu.com.cn/problem/P1638) 逛画展 [学]
+- [ 🚂 ] [P1638](https://www.luogu.com.cn/problem/P1638) 逛画展 [学]
 - [ ] [P1147](https://www.luogu.com.cn/problem/P1147) 连续正整数和 [验]
 
 ## W2 · ④ 前缀和 / 差分（12/10–12/11，3 题）
@@ -39,9 +39,9 @@
 - [ ] [P1036](https://www.luogu.com.cn/problem/P1036) 选数 [验]
 
 ## W3 · ⑥ DFS / BFS（12/14–12/16，3 题）
-- [ ] [P1162](https://www.luogu.com.cn/problem/P1162) 填涂颜色 [学]
+- [ 🚄 ] [P1162](https://www.luogu.com.cn/problem/P1162) 填涂颜色 [学]
 - [ ] [P1443](https://www.luogu.com.cn/problem/P1443) 马的遍历 [验]
-- [ ] [P1596](https://www.luogu.com.cn/problem/P1596) Lake Counting S [迁]
+- [ 🚅 ] [P1596](https://www.luogu.com.cn/problem/P1596) Lake Counting S [迁]
 
 ## W3 · 补 DFS 
 | 状态 | 题目 | 类型 | 关键点 |

@@ -57,3 +57,7 @@ const long long INF_LL = 0x3f3f3f3f3f3f3f3fLL; // 约 4e18
 ## 算法基础-DFS：`Depth First Search`
 
 📖 **[点击这里查看C++ Depth First Search竞赛使用指南 (dfs.md)](./Algorithm-Notes/dfs.md)**
+
+## 算法基础-素数判断
+
+📖 **[点击这里查看C++ 素数判断竞赛使用指南 (prime.md)](./Algorithm-Notes/prime.md)**

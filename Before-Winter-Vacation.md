@@ -33,7 +33,8 @@
 ## W1 · 12/08–12/14 ｜ ④ 前缀和/差分 + ⑦ 贪心 + 大模拟
 
 ### ④ 前缀和 / 差分（3 题）
-- [ ] [P3131](https://www.luogu.com.cn/problem/P3131) Subsequences Summing to Sevens S [学]
+- [ 🚅 ] [P8218](https://www.luogu.com.cn/problem/P8218) 求区间和 [学]
+- [ 🚂 ] [P3131](https://www.luogu.com.cn/problem/P3131) Subsequences Summing to Sevens S [验]
 - [ ] [P2367](https://www.luogu.com.cn/problem/P2367) 语文成绩 [验]
 - [ ] [P2004](https://www.luogu.com.cn/problem/P2004) 领地选择 [迁]
 

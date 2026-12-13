@@ -46,11 +46,12 @@
 > 状态说明：✅ 已做过模板题，可直接盲写；待写 = 先做模板题，再盲写；选写 = 时间够再写。
 > 文件头建议写：模板名 / 模板题号 / 盲写日期 / 3 个坑。
 > 建议顺序：先把 10 个 ✅ 模板按 排序 → 二分 → 双指针 → 前缀 → 搜索 → 枚举 盲写一遍热身，再补 22 个待写；前缀和应用题跟 `prefix_sum` / `difference` / `prefix_sum_2d` 配对。
+> 注意：P2249、P3374、P3367、P3378 这类是"裸模板题"，模板文件要覆盖整族变体（比如 lower / upper / 两套区间 / 找不到），不是把 AC 代码抄一遍；抄一遍那叫题解。
 
 | 分类 | 模板（模板题） | 文件 | 状态 | 首写 / 复查 |
 | :--- | :--- | :--- | :---: | :--- |
 | 排序 | sort + cmp（P1093、P1104） | `Templates/sort_cmp.cpp` | ✅ | |
-| 二分 | lower_bound（P2249） | `Templates/binary_search.cpp` | ✅ | |
+| 二分 | 二分查找族：lower / upper / 闭区间 / 最后一个≤（P2249） | `Templates/binary_search.cpp` | ✅ | |
 | 二分 | 二分答案两套边界（P1873、P1182） | `Templates/binary_answer.cpp` | ✅ | |
 | 二分 | 二分 + 贪心 check（P2678） | `Templates/binary_greedy.cpp` | 待写 | |
 | 双指针 | 滑动窗口（P1638） | `Templates/sliding_window.cpp` | ✅ | |

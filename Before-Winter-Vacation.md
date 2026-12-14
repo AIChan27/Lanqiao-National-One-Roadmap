@@ -96,7 +96,7 @@
 | ④ 前缀和 | P1114 非常男女（prefix_sum）、P3406 海底高铁（difference）、P1719 最大加权矩形（prefix_sum_2d） | [ ] |
 | ② 二分 | P3853 路标设置（binary_greedy） | [ ] |
 | ⑥ BFS | P1135 奇怪的电梯（bfs） | [ ] |
-| ⑦ 贪心 | P1094 纪念品分组（greedy_interval） | [ ] |
+| ⑦ 贪心 | P1094 纪念品分组（greedy_interval） | [✅] |
 | ⑧ DP/背包 | P1115 最大子段和（dp_linear）、P1049 装箱问题（knapsack_01）、P1507 NASA 的食物计划（二维费用） | [ ] |
 | ⑨ LIS | P1091 合唱队形（lis） | [ ] |
 | ⑪ 图论 | P1551 亲戚（dsu）、P4017 最大食物链计数（topo）；选做 P1807 最长路 | [ ] |

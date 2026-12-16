@@ -3,10 +3,23 @@
 
 using namespace std;
 
-const int MAXN = 10000005;
+const int MAXN = 100005;
 int a[MAXN];
 
-bool check(int mid) {}
+bool check(int mid, int N, int K)
+{
+    int num = 0;
+    for (int i = 0; i <= N; i++)
+    {
+        if (a[i] > mid)
+        {
+            num += (a[i] - 1) / mid;
+            if (num > K)
+                return false;
+        }
+    }
+    return true;
+}
 
 int main()
 {
@@ -20,13 +33,17 @@ int main()
         a[i] = val - previous;
         previous = val;
     }
-
-    int left = 0, right = L;
+    a[N] = L - previous;
+    int left = 1, right = L;
     while (left < right)
     {
-        int mid = 1 + (right - left + 1) / 2;
+        int mid = left + (right - left) / 2;
+        if (check(mid, N, K))
+            right = mid;
+        else
+            left = mid + 1;
     }
 
-    // cout << a[left] << "\n";
+    cout << left << "\n";
     return 0;
 }

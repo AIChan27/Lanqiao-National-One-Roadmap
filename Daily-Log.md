@@ -123,5 +123,7 @@
 | 2026-12-14 | 洛谷 | [P1115 最大子段和](https://www.luogu.com.cn/problem/P1115) | [P1115](./Provincial-Competition/Stage-one/Program/P1115.cpp) | 贪心 | 普及− | AC | P1719的前置练手题 |
 | 2026-12-14 | 洛谷 | [P1094 \[NOIP 2007 普及组\] 纪念品分组](https://www.luogu.com.cn/problem/P1094) | [P1094](./Provincial-Competition/Stage-one/Program/P1094.cpp) | 贪心+排序+双指针 | 普及− | AC | 无 |
 | 2026-12-15 | 洛谷 | [P1719 最大加权矩形](https://www.luogu.com.cn/problem/P1719) | [P1719](./Provincial-Competition/Stage-one/Program/P1719.cpp) | 贪心+二维前缀和 | 普及 | AC | 固定上下边界、压缩成一维、套一维结论 |
+| 2026-12-16 | 洛谷 | [P3853 [TJOI2007] 路标设置](https://www.luogu.com.cn/problem/P3853) | [P3853](./Provincial-Competition/Stage-one/Program/P3853.cpp) | 二分答案 | 普及 | AC | 答案是一个数 + 需要最小化最大值/最大化最小值 + 可行性有单调性 + 给定 mid 容易 O(N) 验证 = 二分答案 |
+| 2026-12-16 | 洛谷 | [P2678 [NOIP 2015 提高组] 跳石头](https://www.luogu.com.cn/problem/P2678) | [P3853](./Provincial-Competition/Stage-one/Program/P3853.cpp) | 二分答案 | 普及 | AC | 答案是一个数 + 需要最小化最大值/最大化最小值 + 可行性有单调性 + 给定 mid 容易 O(N) 验证 = 二分答案 |
 
 

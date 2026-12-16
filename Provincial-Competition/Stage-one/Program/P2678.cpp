@@ -8,21 +8,16 @@ int a[MAXN];
 
 bool check(int mid, int n, int m)
 {
-    int num = 0;
+    int num = 0, sum = 0;
     for (int i = 0; i <= n; i++)
     {
-        if (a[i] < mid)
-        {
-            while (a[i] <= mid && i <= n)
-            {
-                i++;
-                num++;
-            }
-            if (num > m)
-                return false;
-        }
+        sum += a[i];
+        if (sum < mid)
+            num++;
+        else
+            sum = 0;
     }
-    return true;
+    return num <= m;
 }
 
 int main()
@@ -47,6 +42,6 @@ int main()
         else
             right = mid - 1;
     }
-    cout<<left<<"\n";
+    cout << left << "\n";
     return 0;
 }

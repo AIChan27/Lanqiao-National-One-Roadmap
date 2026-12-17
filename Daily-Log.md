@@ -19,7 +19,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | | 1 ❌ | 2 ✔️ | 3 ✔️ | 4 ✔️ | 5✔️ | 6 ✔️ |
 | 7 ✔️ | 8 ✔️ | 9 👨‍🎓 | 10 👨‍🎓 | 11 👨‍🎓 | 12 ✔️ | 13 ❌ |
-| 14 ✔️ | 15 ✔️ | 16 | 17 | 18 | 19 | 20 |
+| 14 ✔️ | 15 ✔️ | 16 ✔️ | 17 ✔️ | 18 | 19 | 20 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 | | | |
 
@@ -126,5 +126,5 @@
 | 2026-12-16 | 洛谷 | [P3853 [TJOI2007] 路标设置](https://www.luogu.com.cn/problem/P3853) | [P3853](./Provincial-Competition/Stage-one/Program/P3853.cpp) | 二分答案 | 普及 | AC | 答案是一个数 + 需要最小化最大值/最大化最小值 + 可行性有单调性 + 给定 mid 容易 O(N) 验证 = 二分答案 |
 | 2026-12-16 | 洛谷 | [P2678 [NOIP 2015 提高组] 跳石头](https://www.luogu.com.cn/problem/P2678) | [P2678](./Provincial-Competition/Stage-one/Program/P2678.cpp) | 二分答案 | 普及 | AC | 最短距离的最大值---最大可能性模板 |
 
-| 2026-12- | 洛谷 | [P1824 [USACO05FEB] 进击的奶牛 Aggressive Cows G](https://www.luogu.com.cn/problem/P1824) | [P1824](./Provincial-Competition/Stage-one/Program/P1824.cpp) | 二分答案 | 普及 | AC | 无 |
+| 2026-12-17 | 洛谷 | [P1824 [USACO05FEB] 进击的奶牛 Aggressive Cows G](https://www.luogu.com.cn/problem/P1824) | [P1824](./Provincial-Competition/Stage-one/Program/P1824.cpp) | 二分答案 | 普及 | AC | 无 |
 | 2026-12- | 洛谷 | [P1083 [NOIP 2012 提高组] 借教室](https://www.luogu.com.cn/problem/P1083) | [P1083](./Provincial-Competition/Stage-one/Program/P1083.cpp) | 二分答案 | 普及 | AC | 无 |

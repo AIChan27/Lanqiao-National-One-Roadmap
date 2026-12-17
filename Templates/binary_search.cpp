@@ -23,59 +23,78 @@ using namespace std;
 //   upper_bound(begin, end, x)：第一个 > x
 
 // 写法 2：手写 lower_bound，左闭右开 [l, r)，返回第一个 >= x 的下标，找不到返回 n
-int lowerBound(const vector<int>& a, int x) {
-    int l = 0, r = (int)a.size();
-    while (l < r) {
-        int mid = l + (r - l) / 2;
-        if (a[mid] < x) l = mid + 1;   // mid 不满足，答案在右边
-        else r = mid;                  // mid 可能是答案，保留
+int lowerBound(const vector<int> &a, int x)
+{
+    int left = 0, right = (int)a.size();
+    while (left < right)
+    {
+        int mid = left + (right - left) / 2;
+        if (a[mid] < x)
+            left = mid + 1;
+        else
+            right = mid;
     }
-    return l;                          // l == r
+    return left;
 }
 
 // 写法 3：手写 upper_bound，返回第一个 > x 的下标
-int upperBound(const vector<int>& a, int x) {
-    int l = 0, r = (int)a.size();
-    while (l < r) {
-        int mid = l + (r - l) / 2;
-        if (a[mid] <= x) l = mid + 1;
-        else r = mid;
+int upperBound(const vector<int> &a, int x)
+{
+    int left = 0, right = (int)a.size();
+    while (left < right)
+    {
+        int mid = left + (right - left) / 2;
+        if (a[mid] <= x)
+            left = mid + 1;
+        else
+            right = mid;
     }
-    return l;
+    return left;
 }
 
 // 写法 4：闭区间版本 [l, r]，找第一个 >= x；找不到返回 n
-int lowerBoundClosed(const vector<int>& a, int x) {
-    int l = 0, r = (int)a.size() - 1, ans = (int)a.size();
-    while (l <= r) {
-        int mid = l + (r - l) / 2;
-        if (a[mid] >= x) {
+int lowerBoundClosed(const vector<int> &a, int x)
+{
+    int left = 0, right = (int)a.size() - 1, ans = (int)a.size();
+    while (left <= right)
+    {
+        int mid = left + (right - left) / 2;
+        if (a[mid] >= x)
+        {
             ans = mid;
-            r = mid - 1;               // 左边可能还有更早的
-        } else {
-            l = mid + 1;
+            right = mid - 1; // 左边可能还有更早的
+        }
+        else
+        {
+            left = mid + 1;
         }
     }
     return ans;
 }
 
 // 写法 5：最后一个 <= x 的下标；找不到返回 -1
-int lastLe(const vector<int>& a, int x) {
+int lastLe(const vector<int> &a, int x)
+{
     int l = 0, r = (int)a.size() - 1, ans = -1;
-    while (l <= r) {
+    while (l <= r)
+    {
         int mid = l + (r - l) / 2;
-        if (a[mid] <= x) {
+        if (a[mid] <= x)
+        {
             ans = mid;
-            l = mid + 1;               // 右边可能还有更晚的
-        } else {
+            l = mid + 1; // 右边可能还有更晚的
+        }
+        else
+        {
             r = mid - 1;
         }
     }
     return ans;
 }
 
-int main() {
-    vector<int> a{1, 3, 3, 3, 5, 7};   // 故意放重复元素
+int main()
+{
+    vector<int> a{1, 3, 3, 3, 5, 7}; // 故意放重复元素
 
     // 1) 库函数
     int p1 = (int)(lower_bound(a.begin(), a.end(), 3) - a.begin());
@@ -95,8 +114,10 @@ int main() {
 
     // 5) 找不到的处理：返回 n，取值前必须判越界
     int pos = lowerBound(a, 9);
-    if (pos != (int)a.size()) cout << "5) pos=" << pos << " value=" << a[pos] << '\n';
-    else cout << "5) pos=" << pos << " out of range, do not read a[pos]\n";
+    if (pos != (int)a.size())
+        cout << "5) pos=" << pos << " value=" << a[pos] << '\n';
+    else
+        cout << "5) pos=" << pos << " out of range, do not read a[pos]\n";
 
     return 0;
 }

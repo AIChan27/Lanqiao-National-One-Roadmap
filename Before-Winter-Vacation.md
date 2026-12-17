@@ -50,7 +50,7 @@
 
 | 分类 | 模板（模板题） | 文件 | 状态 | 首写 / 复查 |
 | :--- | :--- | :--- | :---: | :--- |
-| 排序 | sort + cmp（P1093、P1104） | `Templates/sort_cmp.cpp` | ✅ | |
+| 排序 | sort + cmp（P1093、P1104） | `Templates/sort_cmp.cpp` | ✅ | ✅ |
 | 二分 | 二分查找族：lower / upper / 闭区间 / 最后一个≤（P2249） | `Templates/binary_search.cpp` | ✅ | |
 | 二分 | 二分答案两套边界（P1873、P1182） | `Templates/binary_answer.cpp` | ✅ | |
 | 二分 | 二分 + 贪心 check（P2678） | `Templates/binary_greedy.cpp` | 待写 | |
@@ -94,7 +94,7 @@
 | 单元 | 应用题（依赖的模板） | 状态 |
 | :--- | :--- | :---: |
 | ④ 前缀和 | P1114 非常男女（prefix_sum）、P3406 海底高铁（difference）、P1719 最大加权矩形（prefix_sum_2d） | [✅] |
-| ② 二分 | P3853 路标设置（binary_greedy） | [✅] |
+| ② 二分 | P3853 路标设置（binary_greedy）、P2678 跳石头、P1824 进击的奶牛、P1083 借教室 | [] |
 | ⑥ BFS | P1135 奇怪的电梯（bfs） | [ ] |
 | ⑦ 贪心 | P1094 纪念品分组（greedy_interval） | [✅] |
 | ⑧ DP/背包 | P1115 最大子段和（dp_linear）、P1049 装箱问题（knapsack_01）、P1507 NASA 的食物计划（二维费用） | [ ] |

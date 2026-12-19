@@ -62,7 +62,7 @@ int lowerBoundClosed(const vector<int> &a, int x)
         if (a[mid] >= x)
         {
             ans = mid;
-            right = mid - 1; // 左边可能还有更早的
+            right = mid - 1; 
         }
         else
         {
@@ -75,18 +75,18 @@ int lowerBoundClosed(const vector<int> &a, int x)
 // 写法 5：最后一个 <= x 的下标；找不到返回 -1
 int lastLe(const vector<int> &a, int x)
 {
-    int l = 0, r = (int)a.size() - 1, ans = -1;
-    while (l <= r)
+    int left = 0, right = (int)a.size() - 1, ans = -1;
+    while (left <= right)
     {
-        int mid = l + (r - l) / 2;
+        int mid = left + (right - left) / 2;
         if (a[mid] <= x)
         {
             ans = mid;
-            l = mid + 1; // 右边可能还有更晚的
+            left = mid + 1; 
         }
         else
         {
-            r = mid - 1;
+            right = mid - 1;
         }
     }
     return ans;

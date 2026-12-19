@@ -17,6 +17,10 @@ const int dy[4] = {0, -1, 0, +1};
 const int dx[8] = {-1, -1, 0, +1, +1, +1, 0, -1};
 const int dy[8] = {0, -1, -1, -1, 0, +1, +1, +1};
 
+// 象棋棋盘-马走步
+const int dx[8] = {-1, -2, -2, -1, +1, +2, +2, +1};
+const int dy[8] = {-2, -1, +1, +2, +2, +1, -1, -2};
+
 int main()
 {
     freopen("../Datain/filename.datain", "r", stdin);

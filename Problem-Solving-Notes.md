@@ -91,3 +91,6 @@ int mid = low + (high - low) / 2;          // 向下取整
 int mid = low + (high - low + 1) / 2;      // 向上取整
 ```
 
+## 算法基础-BFS图论： `Breadth First Search`
+
+📖 **[点击这里查看C++ Breadth First Search竞赛使用指南 (bfs.md)](./Algorithm-Notes/bfs.md)**

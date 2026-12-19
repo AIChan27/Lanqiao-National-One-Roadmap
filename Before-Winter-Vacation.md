@@ -84,7 +84,7 @@
 | :--- | :--- | :---: |
 | ④ 前缀和 | P1114 非常男女（prefix_sum）、P3406 海底高铁（difference）、P1719 最大加权矩形（prefix_sum_2d） | [✅] |
 | ② 二分 | P3853 路标设置（binary_greedy）、P2678 跳石头、P1824 进击的奶牛、P1083 借教室 | [✅] |
-| ⑥ BFS | P1135 奇怪的电梯（bfs） | [ ] |
+| ⑥ BFS | P1135 奇怪的电梯（bfs） | [✅] |
 | ⑦ 贪心 | P1094 纪念品分组（greedy_interval） | [✅] |
 | ⑧ DP/背包 | P1115 最大子段和（dp_linear）、P1049 装箱问题（knapsack_01）、P1507 NASA 的食物计划（二维费用） | [ ] |
 | ⑨ LIS | P1091 合唱队形（lis） | [ ] |
@@ -145,6 +145,12 @@
 
 - [ ] [P1219](https://www.luogu.com.cn/problem/P1219) 八皇后 [回溯加练，选做]
 - [ ] [P1784](https://www.luogu.com.cn/problem/P1784) 数独 [约束回溯，选做]
+- [ ] [P1443 马的遍历](https://www.luogu.com.cn/problem/P1443)
+- [ ] [P1746 离开中山路](https://www.luogu.com.cn/problem/P1746)
+- [ ] [P1332 血色先锋队](https://www.luogu.com.cn/problem/P1332)
+- [ ] [P2895 Meteor Shower S](https://www.luogu.com.cn/problem/P2895)
+- [ ] [P1379 八数码难题](https://www.luogu.com.cn/problem/P1379)
+- [ ] [P4779 单源最短路径（标准版）](https://www.luogu.com.cn/problem/P4779)
 
 ---
 

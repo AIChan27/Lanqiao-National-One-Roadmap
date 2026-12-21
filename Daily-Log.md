@@ -129,6 +129,7 @@
 | 2026-12-19 | 洛谷 | [P1083 [NOIP 2012 提高组] 借教室](https://www.luogu.com.cn/problem/P1083) | [P1083](./Provincial-Competition/Stage-one/Program/P1083.cpp) | 二分答案+差分 | 普及 | AC | 无 |
 | 2026-12-19 | 洛谷 | [P1135 奇怪的电梯](https://www.luogu.com.cn/problem/P1135) | [P1135](./Provincial-Competition/Stage-one/Program/P1135.cpp) | BFS | 普及 | AC | 无 |
 | 2026-12-19 | 洛谷 | [P1443 马的遍历](https://www.luogu.com.cn/problem/P1443) | [P1443](./Provincial-Competition/Stage-one/Program/P1443.cpp) | BFS | 普及- | AC | 无 |
+| 2026-12-21 | 洛谷 | [B2175 最长公共子序列](https://www.luogu.com.cn/problem/B2175) | [B2175](./Provincial-Competition/Stage-one/Program/B2175.cpp) | LCS+dp | 普及- | AC | 无 |
 
 | 2026-12- | 洛谷 | [P1049 [NOIP 2001 普及组] 装箱问题](https://www.luogu.com.cn/problem/P1049) | [P1049](./Provincial-Competition/Stage-one/Program/P1049.cpp) | 普及 | AC | 无 |
 

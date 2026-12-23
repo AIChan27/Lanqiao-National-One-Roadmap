@@ -131,6 +131,8 @@
 | 2026-12-19 | 洛谷 | [P1443 马的遍历](https://www.luogu.com.cn/problem/P1443) | [P1443](./Provincial-Competition/Stage-one/Program/P1443.cpp) | BFS | 普及- | AC | 无 |
 | 2026-12-21 | 洛谷 | [B2175 最长公共子序列](https://www.luogu.com.cn/problem/B2175) | [B2175](./Provincial-Competition/Stage-one/Program/B2175.cpp) | LCS+dp | 普及- | AC | 无 |
 | 2026-12-23 | 洛谷 | [P1255 数楼梯](https://www.luogu.com.cn/problem/P1255) | [P1255](./Provincial-Competition/Stage-one/Program/P1255.cpp) | dp+Fibonacci+高精度 | 普及- | AC | 无 |
+| 2026-12-23 | LeetCode | [198. 打家劫舍](https://leetcode.cn/problems/house-robber/description/) | [LK198](./Provincial-Competition/Stage-one/Program/LK198.cpp) | dp | 中等 | AC | 无 |
+| 2026-12-23 | 洛谷 | [P1216 [IOI 1994 / USACO1.5] 数字三角形 Number Triangles](https://www.luogu.com.cn/problem/P1216) | [P1216](./Provincial-Competition/Stage-one/Program/P10P121649.cpp) | dp | 普及- | AC | 无 |
 
 | 2026-12- | 洛谷 | [P1049 [NOIP 2001 普及组] 装箱问题](https://www.luogu.com.cn/problem/P1049) | [P1049](./Provincial-Competition/Stage-one/Program/P1049.cpp) | LCS+dp | 普及- | AC | 无 |
 
